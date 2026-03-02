@@ -1,6 +1,6 @@
 ## Hi 👋
-# 💫 About Me:
-Hi! I'm Abi, a Full Stack Development student. <br>While I handle Front-end development to create functional interfaces, my true interest and passion lie in Back-end development.<br>I'm motivated to delve deeper into server logic, database management, and the efficiency of internal processes. My goal is to build robust and scalable applications, understanding how to optimally connect each piece of the system.
+# 💫 About Me
+I'm Abi, a Full Stack Development student. <br>While I handle Front-end development to create functional interfaces, my true interest and passion lie in Back-end development.<br>I'm motivated to delve deeper into server logic, database management, and the efficiency of internal processes. My goal is to build robust and scalable applications, understanding how to optimally connect each piece of the system.
 
 
 ## 🌐 Socials:
